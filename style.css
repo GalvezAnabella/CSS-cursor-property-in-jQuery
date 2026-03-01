@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: black;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;       /* This allows images to move to the next row */
+    justify-content: center;
+    gap: 20px;
+    margin: 30px auto;    /* Centers the gallery on the page */
+    max-width: 400px;     /* Forces a 2x2 layout */
+}
+
+.image-container {
+    background: pink;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 255, 0, 1);
+    width: 170px;         /* Specific width for each box */
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto 8px;
+    cursor: crosshair;    /* Hover requirement */
+}
+
+.label {
+    font-weight: bold;
+    color: red;
+}
+
+h2 {
+    color: black;   
+    background-color: white; 
+    
+    padding: 10px 20px;           
+    display: inline-block;          
+    border-radius: 8px;            
+}
+
+.welcome-caption {
+    
+    color: yellow; 
+    font-size: 18px;
+    font-style: italic;
+    margin-top: -10px; 
+    margin-bottom: 30px;
+    font-weight: 500;
+}
